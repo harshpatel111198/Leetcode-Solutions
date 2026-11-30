@@ -1,15 +1,15 @@
 -- Write your PostgreSQL query statement below
 with friend_count as
-    (select requester_id
+    (select requester_id as id
     from RequestAccepted 
     union all
-    select accepter_id
+    select accepter_id as id
     from RequestAccepted 
    
     )
 
-select requester_id as id, count(requester_id) as num
+select id, count(*) as num
 from friend_count
-group by requester_id
-order by count(requester_id) desc
+group by id
+order by num desc
 limit 1;
