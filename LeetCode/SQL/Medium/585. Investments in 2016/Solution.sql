@@ -9,7 +9,7 @@
 -- select * from cte;
 
 
-select round(sum(tiv_2016)::integer, 2) as tiv_2016
+select round(sum(tiv_2016)::deci, 2) as tiv_2016
 from Insurance
 where tiv_2015 in (
     select tiv_2015 
