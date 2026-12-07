@@ -1,2 +1,6 @@
-# Write your MySQL query statement below
-select Max(salary) as SecondHighestSalary from Employee where (select Max(salary) from Employee) > salary;
+-- Write your PostgreSQL query statement below
+select  max(x.salary) as SecondHighestSalary
+from (select id, salary,
+        dense_rank() over(order by salary desc) as dr
+    from Employee) x
+where x.dr = 2;
