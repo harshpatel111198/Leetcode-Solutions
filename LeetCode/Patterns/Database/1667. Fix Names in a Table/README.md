@@ -1,6 +1,6 @@
 # 📝 1667. Fix Names in a Table (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/fix-names-in-a-table)
+🔗 [Problem Link](https://leetcode.com/problems/fix-names-in-a-table/?envType=study-plan-v2&envId=top-sql-50)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-SQL-blue)
 
