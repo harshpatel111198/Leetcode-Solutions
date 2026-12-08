@@ -2,7 +2,8 @@ class Solution:
     def searchRange(self, nums: list[int], target: int) -> list[int]:
         low = 0
         high = len(nums) - 1
-        res = [-1, -1]
+        res1 = -1 
+        res2 = -1
         while low <= high:
                 mid = (low + high)//2
 
@@ -11,8 +12,11 @@ class Solution:
                 elif nums[mid] > target:
                     high = mid - 1
                 else: 
-                    res[0] = mid
+                    res1 = mid
                     high = mid - 1
+        # low = res[0]
+        low = 0
+        high = len(nums) - 1
         while low <= high:
                 mid = (low + high)//2
 
@@ -21,11 +25,9 @@ class Solution:
                 elif nums[mid] > target:
                     high = mid - 1
                 else:
-                    if res[-1] == - 1:
-                        res[-1] = mid
-                    else:
-                        res[0] = mid
+                    res2 = mid
+                  
                     low = mid + 1
 
 
-        return sorted(res)
+        return [res1,res2]
