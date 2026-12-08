@@ -1,6 +1,6 @@
 # 📝 34. Find First and Last Position of Element in Sorted Array (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/)
+🔗 [Problem Link](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
@@ -21,7 +21,7 @@ If  `target`  is not found in the array, return  `[-1, -1]` .
 
 You must write an algorithm with  `O(log n)`  runtime complexity.
 
-**Example 1:**
+OriginalPython3 **Example 1:**
 
 ```
 Input: nums = [5,7,7,8,8,10], target = 8
