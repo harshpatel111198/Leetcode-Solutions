@@ -23,19 +23,17 @@ Given the array  `nums`   **after**  the rotation and an integer  `target` , ret
 
 You must decrease the overall operation steps as much as possible.
 
-**Example 1:**
+OriginalPython3 **Example 1:**
 
 ```
-Input: nums = [2,5,6,0,0,1,2], target = 0
-Output: true
+Input:nums = [2, 5, 6, 0, 0, 1, 2]target = 0Output: true
 
 ```
 
 **Example 2:**
 
 ```
-Input: nums = [2,5,6,0,0,1,2], target = 3
-Output: false
+Input:nums = [2, 5, 6, 0, 0, 1, 2]target = 3Output: false
 
 ```
 
