@@ -1,6 +1,6 @@
 # 📝 81. Search in Rotated Sorted Array II (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/search-in-rotated-sorted-array-ii)
+🔗 [Problem Link](https://leetcode.com/problems/search-in-rotated-sorted-array-ii/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
@@ -8,8 +8,8 @@
 Array, Binary Search
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 0 ms
+- **Memory:** 19.6 MB
 
 ---
 
@@ -23,17 +23,19 @@ Given the array  `nums`   **after**  the rotation and an integer  `target` , ret
 
 You must decrease the overall operation steps as much as possible.
 
-OriginalPython3 **Example 1:**
+**Example 1:**
 
 ```
-Input:nums = [2, 5, 6, 0, 0, 1, 2]target = 0Output: true
+Input: nums = [2,5,6,0,0,1,2], target = 0
+Output: true
 
 ```
 
 **Example 2:**
 
 ```
-Input:nums = [2, 5, 6, 0, 0, 1, 2]target = 3Output: false
+Input: nums = [2,5,6,0,0,1,2], target = 3
+Output: false
 
 ```
 
