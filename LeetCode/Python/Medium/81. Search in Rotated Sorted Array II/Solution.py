@@ -7,8 +7,7 @@ class Solution:
 
             if nums[mid] == target:
                 return True
-            
-            if target >= nums[r]:
+            if nums[mid] < target and nums[mid] <= nums[r]:
                 r = mid
             else:
                 l = mid + 1
