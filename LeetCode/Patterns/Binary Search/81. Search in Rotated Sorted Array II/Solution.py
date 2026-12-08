@@ -5,7 +5,7 @@ class Solution:
         while l < r:
             mid = (l + r)//2
 
-            if nums[mid] == target:
+            if nums[mid] == target or nums[l] == target or nums[r] == target:
                 return True
             if nums[mid] < target and nums[mid] <= nums[r]:
                 r = mid
