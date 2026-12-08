@@ -2,13 +2,26 @@ class Solution:
     def search(self, nums: list[int], target: int) -> bool:
         l = 0
         r = len(nums) - 1
-        while l < r:
+        while l <= r:
             mid = (l + r)//2
 
-            if nums[mid] == target or nums[l] == target or nums[r] == target:
+            if nums[mid] == target:
                 return True
-            if nums[mid] < target and nums[mid] <= nums[r]:
-                r = mid
+              
+            if nums[mid] == nums[l]:
+                l += 1
+                continue
+
+            if nums[mid] < nums[l]:
+                if nums[mid] < target <= nums[r]:
+                    l = mid + 1
+                else:
+                    r = mid - 1
             else:
-                l = mid + 1
+                if nums[l] <= target < nums[mid]:
+                    r = mid - 1
+                else:
+                    l = mid + 1
+
+
         return False
