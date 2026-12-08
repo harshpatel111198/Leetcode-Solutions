@@ -10,7 +10,7 @@ class Solution:
                     r = mid 
                     mid = (r + l) // 2
                 else:
-                    l = mid
+                    l = mid + 1 
                     mid = (r + l) // 2 
             else:
                 if nums[r] == nums[mid]:

@@ -1,6 +1,6 @@
 # 📝 153. Find Minimum in Rotated Sorted Array (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/?envType=problem-list-v2&envId=array)
+🔗 [Problem Link](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
@@ -28,10 +28,11 @@ Given the sorted rotated array  `nums`  of  **unique**  elements, return  *the m
 
 You must write an algorithm that runs in  `O(log n) time` .
 
-OriginalPython3 **Example 1:**
+**Example 1:**
 
 ```
-Input:nums = [3, 4, 5, 1, 2]Output: 1
+Input: nums = [3,4,5,1,2]
+Output: 1
 Explanation: The original array was [1,2,3,4,5] rotated 3 times.
 
 ```
@@ -39,7 +40,8 @@ Explanation: The original array was [1,2,3,4,5] rotated 3 times.
 **Example 2:**
 
 ```
-Input:nums = [4, 5, 6, 7, 0, 1, 2]Output: 0
+Input: nums = [4,5,6,7,0,1,2]
+Output: 0
 Explanation: The original array was [0,1,2,4,5,6,7] and it was rotated 4 times.
 
 ```
@@ -47,7 +49,8 @@ Explanation: The original array was [0,1,2,4,5,6,7] and it was rotated 4 times.
 **Example 3:**
 
 ```
-Input:nums = [11, 13, 15, 17]Output: 11
+Input: nums = [11,13,15,17]
+Output: 11
 Explanation: The original array was [11,13,15,17] and it was rotated 4 times. 
 
 ```
