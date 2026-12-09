@@ -1,12 +1,24 @@
 class Solution:
     def findMin(self, nums: list[int]) -> int:
         l,r = 0, len(nums) - 1
-        res = -1
-        while l <= r:
-            mid = (r + l)//2 
-            if nums[mid] > nums[r]:
-                l = mid + 1
+        mid = (r + l) // 2
+        while l < r:
+            if nums[l] < nums[r]:
+                if nums[l] == nums[mid]:
+                    break
+                if nums[l] < nums[mid]:
+                    r = mid 
+                    mid = (r + l) // 2
+                else:
+                    l = mid + 1 
+                    mid = (r + l) // 2 
             else:
-                res = mid
-                r = mid - 1 
-        return nums[res]
+                if nums[r] == nums[mid]:
+                    break
+                if nums[r] < nums[mid]:
+                    l = mid + 1
+                    mid =  (r + l)//2 
+                else:
+                    r = mid
+                    mid =(r + l)//2 
+        return nums[mid]
