@@ -18,7 +18,7 @@ class Solution:
                         flowers = 0
                 else:
                     flowers = 0
-                if total >= m:
+                if total == m:
                     return True
             return False
 
