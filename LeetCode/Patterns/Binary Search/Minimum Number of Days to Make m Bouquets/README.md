@@ -1,6 +1,6 @@
 # 📝 Minimum Number of Days to Make m Bouquets (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/)
+🔗 [Problem Link](https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
@@ -8,7 +8,7 @@
 Array, Binary Search
 
 ### 🚀 Performance
-- **Runtime:** Successfully Evaluated
+- **Runtime:** N/A
 - **Memory:** N/A
 
 ---
