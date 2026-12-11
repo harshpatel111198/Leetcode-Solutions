@@ -1,10 +1,8 @@
 class Solution:
     def hIndex(self, citations: list[int]) -> int:
-        low = citations[0]
+        low = 0
         high = len(citations)
         res = 0
-        if high == 1:
-            return 1
         def isPossible(citation, mid):
             total = 0
             for i in citation:

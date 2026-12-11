@@ -1,6 +1,6 @@
 # 📝 H (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/h-index-ii)
+🔗 [Problem Link](https://leetcode.com/problems/h-index-ii/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
