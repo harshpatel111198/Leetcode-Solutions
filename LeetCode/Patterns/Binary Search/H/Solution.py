@@ -3,11 +3,14 @@ class Solution:
         low = citations[0]
         high = len(citations)
         res = 0
+        if high == 1:
+            return 1
         def isPossible(citation, mid):
             total = 0
             for i in citation:
                 if i >= mid:
                     total += 1
+            print(total)
             if total >= mid:
                 return True
             else:
