@@ -8,7 +8,7 @@ class Solution:
             for i in citation:
                 if i >= mid:
                     total += 1
-            print(total)
+           
             if total >= mid:
                 return True
             else:
