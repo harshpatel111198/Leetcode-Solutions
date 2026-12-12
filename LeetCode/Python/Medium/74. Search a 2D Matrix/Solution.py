@@ -17,8 +17,7 @@ class Solution:
         ind = 0
         while low<=high:
             mid = (low+high)//2
-            # if  target >= matrix[mid][0] and target <= matrix[mid][len(matrix[mid]) - 1]:
-            if target in matrix[mid]:
+            if  target >= matrix[mid][0] and target <= matrix[mid][len(matrix[mid]) - 1]:
                 return True if self.binary_search(matrix[mid],0,len(matrix[mid])-1,target) else False
                 
             elif matrix[mid][0] < target:
