@@ -8,8 +8,8 @@
 Array, Binary Search, Sorting, Heap (Priority Queue), Matrix
 
 ### 🚀 Performance
-- **Runtime:** 164 ms
-- **Memory:** 20.4 MB
+- **Runtime:** 168 ms
+- **Memory:** 20.1 MB
 
 ---
 
