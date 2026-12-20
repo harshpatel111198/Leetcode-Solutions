@@ -1,6 +1,6 @@
 # 📝 Sum of Subarray Ranges (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/sum-of-subarray-ranges/solutions/?envType=daily-question&envId=2026-12-20)
+🔗 [Problem Link](https://leetcode.com/problems/sum-of-subarray-ranges/solutions/8654251/two-stacks-one-pass-on-animated-walkthro-jbh5/?envType=daily-question&envId=2026-12-20)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
