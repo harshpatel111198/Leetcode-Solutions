@@ -1,6 +1,6 @@
 # 📝 Sum of Subarray Ranges (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/sum-of-subarray-ranges)
+🔗 [Problem Link](https://leetcode.com/problems/sum-of-subarray-ranges/solutions/?envType=daily-question&envId=2026-12-20)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
@@ -8,7 +8,7 @@
 No tags found
 
 ### 🚀 Performance
-- **Runtime:** N/A
+- **Runtime:** Successfully Evaluated
 - **Memory:** N/A
 
 ---
